@@ -1,0 +1,19 @@
+# Data — scraped Reddit mental-health posts, not redistributed (see data/README.md)
+data/*.csv
+
+# Generated outputs (produced by the R scripts in the working directory)
+/*.png
+/*.csv
+Table*.png
+Table*.csv
+Figure*.png
+Optional_*.png
+Optional_*.csv
+clean_modeling_dataset.csv
+
+# R session cruft
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
